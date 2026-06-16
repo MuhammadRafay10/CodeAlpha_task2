@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Social Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">CodeAlpha Social</div>
+        <nav>
+            <button id="logoutBtn" class="btn hidden">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="authScreen" class="card">
+            <h2 id="authTitle">Login to Your Account</h2>
+            <form id="authForm">
+                <div class="form-group hidden" id="nameField">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="authEmail">Email Address</label>
+                    <input type="email" id="authEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="authPassword">Password</label>
+                    <input type="password" id="authPassword" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" id="authSubmitBtn" class="btn btn-primary">Login</button>
+            </form>
+            <p class="toggle-text">
+                <span id="authToggleLink">Don't have an account? Register here</span>
+            </p>
+        </section>
+
+        <section id="feedScreen" class="hidden">
+            <div class="card create-post-card">
+                <h3>Share Something</h3>
+                <form id="postForm">
+                    <textarea id="postContent" placeholder="What's on your mind?" required></textarea>
+                    <input type="text" id="postImage" placeholder="Optional: Image URL link">
+                    <button type="submit" class="btn btn-primary">Post</button>
+                </form>
+            </div>
+
+            <div id="postsContainer">
+                </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
